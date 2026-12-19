@@ -34,3 +34,11 @@ Safe, fast, modern C++ for your robotics and control systems: architecture, Kalm
 [LinkedIn](https://www.linkedin.com/in/francoiscarouge/) · [Sponsor](http://paypal.me/francoiscarouge) · M.S. Computer Engineering, [Lehigh University](https://www.lehigh.edu/) and [ESIGELEC](https://en.esigelec.fr/)
 
 <img src="flags/fr.svg" alt="French" title="French" height="20"> <img src="flags/en.svg" alt="English" title="English" height="20"> <img src="flags/pt.svg" alt="Portuguese" title="Portuguese" height="20">
+
+<a href="https://www.star-history.com/?repos=francoiscarouge%2Fkalman%2Cfrancoiscarouge%2Ftypedlinearalgebra%2Cfrancoiscarouge%2Fsparselinearalgebra&type=timeline&logscale=&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra&type=timeline&theme=dark&logscale&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra&type=timeline&logscale&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra&type=timeline&logscale&legend=top-left" />
+ </picture>
+</a>
