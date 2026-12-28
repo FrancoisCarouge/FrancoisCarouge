@@ -9,6 +9,7 @@ Fifteen years of leading large-scale distributed control and robotics software i
 - **[Kalman](https://github.com/FrancoisCarouge/Kalman)**: Kalman filters for C++26: backend-agnostic, declarative, compile-time safe, public domain.
 - **[TypedLinearAlgebra](https://github.com/FrancoisCarouge/TypedLinearAlgebra)**: strongly-typed  heterogenous linear algebra facade: backend-agnostic, zero runtime cost, compile-time safe, public domain.
 - **[SparseLinearAlgebra](https://github.com/FrancoisCarouge/SparseLinearAlgebra)**: compile-time sparsity pattern linear algebra: structural zeros cost no memory and no operation, freestanding, real-time, public domain.
+- **[GstKalman](https://github.com/FrancoisCarouge/GstKalman)**: Kalman filter plugin for GStreamer video pipelines: one filter per pixel, parallel on the CPU, public domain.
 - **Unreal Engine 4**: location and magnetic field [plugins](https://www.fab.com/sellers/Cerise%20Software).
 
 ### Experience
@@ -35,10 +36,10 @@ Safe, fast, modern C++ for your robotics and control systems: architecture, Kalm
 
 <img src="flags/fr.svg" alt="French" title="French" height="20"> <img src="flags/en.svg" alt="English" title="English" height="20"> <img src="flags/pt.svg" alt="Portuguese" title="Portuguese" height="20">
 
-<a href="https://www.star-history.com/?repos=francoiscarouge%2Fkalman%2Cfrancoiscarouge%2Ftypedlinearalgebra%2Cfrancoiscarouge%2Fsparselinearalgebra&type=timeline&logscale=&legend=top-left">
+<a href="https://www.star-history.com/?repos=francoiscarouge%2Fkalman%2Cfrancoiscarouge%2Ftypedlinearalgebra%2Cfrancoiscarouge%2Fsparselinearalgebra%2Cfrancoiscarouge%2Fgstkalman&type=timeline&logscale=&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra&type=timeline&theme=dark&logscale&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra&type=timeline&logscale&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra&type=timeline&logscale&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra%2Cfrancoiscarouge/gstkalman&type=timeline&theme=dark&logscale&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra%2Cfrancoiscarouge/gstkalman&type=timeline&logscale&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=francoiscarouge/kalman%2Cfrancoiscarouge/typedlinearalgebra%2Cfrancoiscarouge/sparselinearalgebra%2Cfrancoiscarouge/gstkalman&type=timeline&logscale&legend=top-left" />
  </picture>
 </a>
